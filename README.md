@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Santanu Mohapatra</h1>
   <strong>Senior Software Engineer · Pune, India</strong>
-  <p><strong>Full-stack engineering &nbsp;·&nbsp; Healthcare software &nbsp;·&nbsp; Applied AI</strong></p>
+  <p><strong>Full-stack engineering &nbsp;·&nbsp; Healthcare domain &nbsp;·&nbsp; Practicing AI</strong></p>
   <p>
     <a href="https://santanu.online"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/santanu-mohapatra-880204200/">LinkedIn</a> &nbsp;·&nbsp;

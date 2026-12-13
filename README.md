@@ -58,10 +58,5 @@ Python Google ADK Gemini Flash-Lite Streamlit
     <img width="38" height="38" alt="jest" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/jest/jest-plain.svg" />&nbsp;
     <img width="38" height="38" alt="postman" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/postman/postman-original.svg" />&nbsp;
   </p>
-  <p><code>Azure</code> · <code>AWS</code> · <code>GitHub</code> · <code>GitLab</code> · <code>Jest</code> · <code>Postman</code></p>
-</div>📊 GitHub activity
-🟩 Contribution calendar · 📦 Repositories · 🔀 Pull requests · ⭐ Stars
-<!-- activity:start -->
-<!-- activity:end --><p align="center">
-  Working on healthcare software, web performance or AI agents? <a href="mailto:santanu.07.m@gmail.com"><strong>Let’s talk.</strong></a>
+
 </p>

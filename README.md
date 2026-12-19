@@ -5,55 +5,69 @@
 </p>
 
 <p align="center">
-  <a href="https://santanu.online"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/santanu-mohapatra/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:santanu.07.m@gmail.com"><strong>santanu.07.m@gmail.com</strong></a>
+  <a href="https://santanu.online"><img src="https://img.shields.io/badge/portfolio-santanu.online-181B1B?style=flat-square&labelColor=FFB020" alt="Portfolio: santanu.online" /></a>
+  <a href="https://www.linkedin.com/in/santanu-mohapatra/"><img src="https://img.shields.io/badge/linkedin-santanu--mohapatra-181B1B?style=flat-square&labelColor=FFB020" alt="LinkedIn" /></a>
+  <a href="mailto:santanu.07.m@gmail.com"><img src="https://img.shields.io/badge/email-santanu.07.m%40gmail.com-181B1B?style=flat-square&labelColor=FFB020" alt="Email" /></a>
 </p>
 
----
+```ts
+const santanu = {
+  base: "Pune, India",
+  experience: "4+ years · remote across India & US",
+  now: "Sindric Solutions (Zimmer Biomet)",
+  before: "Newgen DigitalWorks · led 4 engineers",
+  exploring: "Masai AI Residency · IIT Patna Vishlesan i-Hub",
+  stack: {
+    ui: ["React", "Next.js", "TypeScript", "MUI", "MobX", "i18n"],
+    api: ["C#", "ASP.NET Core", "Microservices", "EF Core", "Node", "Express"],
+    data: ["PostgreSQL", "MySQL", "MongoDB", "Prisma", "Redis", "BullMQ"],
+    cloud: ["AWS", "Azure", "Azure Service Bus", "JWT / RBAC"],
+    ai: ["Gemini", "LLMs", "Google ADK", "Tool Calling", "Guardrails"],
+    craft: ["Playwright", "Kotlin (Android)", "Three.js"],
+  },
+  rules: ["measure first", "small PRs", "index your foreign keys"],
+} as const;
+```
 
-### About
+### Anatomy of an ordinary click
 
-I'm based in Pune with **4+ years** of remote full-stack experience building enterprise web applications across healthcare, automotive, aviation, financial services, and diagnostics.
+```text
+  [ click ] ──► Interfaces ──► Services ──► Cloud ──► Data
+                 React /        .NET /      Azure /    Postgres /
+                 Next.js        Node        AWS        MySQL
+                                  │
+                                  └──► Applied AI (LLMs · agents · HITL guardrails)
+```
 
-Currently, I work at **Sindric Solutions (Sindric Labs Pvt. Ltd.)** on **Zimmer Biomet**'s multilingual case management platform—covering case lifecycles, role-based permissions, medical imaging workflows, data grids, and internationalization.
+### Shipping right now
 
-Previously, I spent 3+ years at **Newgen DigitalWorks**, progressing from Software Developer to Software Engineer and leading a team of four developers on Azure-hosted web applications and ASP.NET Core microservices.
+| Build | Under the hood | Link |
+| --- | --- | --- |
+| **PedalPoint** | Height → frame fit, PIN code delivery rules, atomic Postgres checkout (`FOR UPDATE` + `stock_version` locking), 3D bike studio, 19 Playwright API checks | [Live ↗](https://pedalpoint.webyor.com) |
+| **Stratiq** | Multi-tenant analytics (`Express` · `Prisma` · `Redis` · `BullMQ` · `Gemini`) with **Ride Signals** restock simulation & INR CSV parsing | [Live ↗](https://stratiq.webyor.com) |
+| **FitNest · Nia** | Bilingual (EN/HI) support agent (`Google ADK` · `Gemini` · `Streamlit`) with FAQ grounding, guardrails & consent-gated ticket creation | Residency build |
 
----
+<details>
+<summary><code>trace("production-impact")</code> — shipped work</summary>
+<br />
 
-### Selected Impact
+```text
+Zimmer Biomet   → Modular case lifecycle, RBAC/entitlements, CT scan uploads
+(Sindric)         via pre-signed URLs, data grids & i18n (Next.js, MUI, .NET, MySQL, AWS)
 
-- **Zimmer Biomet (Sindric Solutions):** Refactored a tightly coupled case management module into reusable React components, custom hooks, shared dialogs, and strongly typed APIs; implemented RBAC/entitlements, CT scan uploads via pre-signed URLs, enhanced data grids, and i18n using Next.js, TypeScript, Material UI, .NET, MySQL, and AWS.
-- **Hyderabad International Airport (HIAL):** Reduced Largest Contentful Paint from **10.2s → 0.8s** through image optimization and deferred loading of non-critical resources and the chatbot.
-- **TVS Motor:** Built ASP.NET Core REST APIs in a microservices architecture with EF Core and PostgreSQL over **10,000+ automotive lead records**, routing leads in real time via Azure Service Bus across **4,000+ dealers**.
-- **PDS Limited:** Led development of interactive financial visualizations, trading charts, and a geographical business presence globe mapping international operations.
+Hyderabad       → Cut Largest Contentful Paint from 10.2s → 0.8s via image
+Airport (HIAL)    optimization and deferred loading of non-critical assets & chatbot
 
----
+TVS Motor       → ASP.NET Core microservices over 10,000+ leads in PostgreSQL,
+                  routed real time via Azure Service Bus to 4,000+ dealers
 
-### Featured Builds
+PDS Limited     → Interactive financial charts & global presence globe
+```
 
-- **[PedalPoint](https://pedalpoint.webyor.com)** — Full-stack bicycle storefront (`Next.js`, `PostgreSQL / Neon`, `Three.js`, `Playwright`) with height-based frame fitting, PIN code delivery rules, atomic transactional checkout (`FOR UPDATE` + `stock_version` optimistic concurrency), a 3D bike studio, and 19 automated API/regression checks.
-- **[Stratiq](https://stratiq.webyor.com)** — Multi-tenant marketing analytics platform (`React`, `Express`, `Prisma`, `PostgreSQL`, `Redis`, `BullMQ`, `Gemini`) featuring **Ride Signals** restock planning and INR CSV analytics.
-- **FitNest Support Agent (Nia)** — Grounded English/Hindi support assistant (`Google ADK`, `Gemini`, `Streamlit`) with FAQ retrieval, guardrails for sensitive requests, and consent-gated escalated ticket creation.
+</details>
 
----
+<br />
 
-### Tech Stack
-
-| Layer | Technologies |
-| --- | --- |
-| **Frontend** | React.js, Next.js, TypeScript, Material UI, MobX, Gatsby, Strapi, WordPress, i18n |
-| **Backend** | C#, ASP.NET Core, Microservices, EF Core, Node.js, Express.js, REST APIs, JWT / RBAC |
-| **Data** | PostgreSQL, MySQL, MongoDB, Prisma, Redis, BullMQ |
-| **Cloud & Messaging** | AWS, Microsoft Azure, Azure Service Bus |
-| **Mobile & Testing** | Kotlin (Android), Playwright |
-| **Applied AI** | Gemini, LLMs, AI Agents, Google ADK, Tool Calling, Prompt & Context Engineering, Guardrails |
-
----
-
-### Applied AI
-
-I'm expanding into applied AI engineering through the **Masai AI Residency (IIT Patna Vishlesan i-Hub)**—focused on LLM-powered applications, tool-calling agents, knowledge-grounded conversational workflows, human-in-the-loop guardrails, and automated testing and evaluation.
+<p align="center">
+  <sub>Small PRs. Honest metrics. Zero shortcuts in production. · <a href="https://santanu.online">Say hi to SM-47 on santanu.online ↗</a></sub>
+</p>

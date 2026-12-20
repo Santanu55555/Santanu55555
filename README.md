@@ -45,7 +45,7 @@ const santanu = {
 | --- | --- | --- |
 | **PedalPoint** | Height → frame fit, PIN code delivery rules, atomic Postgres checkout (`FOR UPDATE` + `stock_version` locking), 3D bike studio, 19 Playwright API checks | [Live ↗](https://pedalpoint.webyor.com) |
 | **Stratiq** | Multi-tenant analytics (`Express` · `Prisma` · `Redis` · `BullMQ` · `Gemini`) with **Ride Signals** restock simulation & INR CSV parsing | [Live ↗](https://stratiq.webyor.com) |
-| **FitNest · Nia** | Bilingual (EN/HI) support agent (`Google ADK` · `Gemini` · `Streamlit`) with FAQ grounding, guardrails & consent-gated ticket creation | Residency build |
+| **FitNest · Nia** | Bilingual (EN/HI) support agent (`Google ADK` · `Gemini` · `Streamlit`) with FAQ grounding, guardrails & consent-gated ticket creation | [Live ↗](https://fitnest-store-support.onrender.com) |
 
 <details>
 <summary><code>trace("production-impact")</code> — shipped work</summary>

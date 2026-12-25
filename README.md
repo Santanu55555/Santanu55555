@@ -14,7 +14,7 @@
 const santanu = {
   base: "Pune, India",
   experience: "4+ years · remote across India & US",
-  now: "Sindric Solutions (Zimmer Biomet)",
+  now: "Sindric Solutions",
   before: "Newgen DigitalWorks · led 4 engineers",
   exploring: "Masai AI Residency · IIT Patna Vishlesan i-Hub",
   stack: {
